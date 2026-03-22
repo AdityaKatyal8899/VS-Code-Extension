@@ -1,0 +1,51 @@
+{
+  "name": "the-language-support",
+  "displayName": "THE Lang (official by publisher: AdityaKatyal)",
+  "description": "Syntax highlighting and basic support for THE programming language",
+  "publisher": "AdityaKatyal",
+  "version": "0.0.3",
+  "icon": "icons/the-icon.ico",
+  "engines": {
+    "vscode": "^1.110.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "main": "./extension.js",
+  "activationEvents": [
+    "onLanguage: the"
+  ],
+  
+  "contributes": {
+    "languages": [
+      {
+        "id": "the",
+        "aliases": [
+          "THE",
+          "the"
+        ],
+        "extensions": [
+          ".the"
+        ],
+
+        "configuration": "./language-configuration.json"
+      }
+    ],
+
+    "grammars": [
+      {
+        "language": "the",
+        "scopeName": "source.the",
+        "path": "./syntaxes/the.tmLanguage.json"
+      }
+    ],
+    
+      "iconThemes": [
+        {
+          "id": "the-icon",
+          "label": "THE Icons",
+          "path": "./icons/theme.json"
+        }
+      ]
+  }
+}

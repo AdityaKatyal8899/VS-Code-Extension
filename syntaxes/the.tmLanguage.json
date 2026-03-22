@@ -1,0 +1,34 @@
+{
+  "scopeName": "source.the",
+  "patterns": [
+    {
+      "name": "keyword.control.the",
+      "match": "\\b(if|else|try|catch|LoopTill|LoopIn|func|function|return|next|stop|idle)\\b"
+    },
+    {
+      "name": "support.function.the",
+      "match": "\\b(give|get|throw|raise)\\b"
+    },
+    {
+      "name": "storage.type.the",
+      "match": "\\b(INT|BINT|FLO|STR|BOOL|CHAR)\\b"
+    },
+    {
+      "name": "constant.language.boolean.the",
+      "match": "\\b(true|false|True|False)\\b"
+    },
+    {
+      "name": "keyword.operator.the",
+      "match": "\\b(and|or|not)\\b"
+    },
+    {
+      "name": "constant.numeric.the",
+      "match": "\\b[0-9]+\\b"
+    },
+    {
+      "name": "string.quoted.double.the",
+      "begin": "\"",
+      "end": "\""
+    }
+  ]
+}

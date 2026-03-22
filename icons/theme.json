@@ -1,0 +1,11 @@
+{
+    "iconDefinitions": {
+        "_the_file": {
+            "iconPath": "./the-icon.ico"
+        }
+    },
+
+    "fileExtensions": {
+        "the": "_the_file"
+    }
+}
